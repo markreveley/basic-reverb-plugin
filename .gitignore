@@ -1,0 +1,36 @@
+# Build directories
+build/
+cmake-build-*/
+Builds/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+_deps/
+
+# Compiled files
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+*.a
+*.lib
+*.exe
+
+# JUCE specific
+JuceLibraryCode/
+*.jucer.user
+
+# System files
+Thumbs.db
